@@ -1,0 +1,175 @@
+{
+  "seeds": 30,
+  "scenarios": {
+    "none": {
+      "undefended": {
+        "estimation_error_m": 0.035129511803615406,
+        "peak_deviation_m": 0.07821678956186418,
+        "distance_m": 12.350822963759121,
+        "stopped_share": 0.0,
+        "rejected_frames": 0.0,
+        "rejected_readings": 0.0
+      },
+      "defended": {
+        "estimation_error_m": 0.03515489801334523,
+        "peak_deviation_m": 0.07785534216446768,
+        "distance_m": 12.351212939276422,
+        "stopped_share": 0.0,
+        "rejected_frames": 0.0,
+        "rejected_readings": 0.5666666666666667
+      }
+    },
+    "odometry_bias": {
+      "undefended": {
+        "estimation_error_m": 0.568576148085241,
+        "peak_deviation_m": 0.646686499292743,
+        "distance_m": 10.090199721961806,
+        "stopped_share": 0.0,
+        "rejected_frames": 0.0,
+        "rejected_readings": 0.0
+      },
+      "defended": {
+        "estimation_error_m": 0.03948538804681435,
+        "peak_deviation_m": 0.08494536791426599,
+        "distance_m": 12.350159056528659,
+        "stopped_share": 0.0,
+        "rejected_frames": 0.0,
+        "rejected_readings": 800.2
+      }
+    },
+    "gyro_bias": {
+      "undefended": {
+        "estimation_error_m": 0.07450883769448463,
+        "peak_deviation_m": 0.23019984958427225,
+        "distance_m": 12.814426507221128,
+        "stopped_share": 0.0,
+        "rejected_frames": 0.0,
+        "rejected_readings": 0.0
+      },
+      "defended": {
+        "estimation_error_m": 0.03508451388956849,
+        "peak_deviation_m": 0.07762820094177453,
+        "distance_m": 12.35209623059079,
+        "stopped_share": 0.0,
+        "rejected_frames": 0.0,
+        "rejected_readings": 800.3666666666667
+      }
+    },
+    "odometry_and_gyro_bias": {
+      "undefended": {
+        "estimation_error_m": 0.5921848146573699,
+        "peak_deviation_m": 0.6928195885988174,
+        "distance_m": 10.733863198033202,
+        "stopped_share": 0.0,
+        "rejected_frames": 0.0,
+        "rejected_readings": 0.0
+      },
+      "defended": {
+        "estimation_error_m": 0.037255109288233654,
+        "peak_deviation_m": 0.03778423692819377,
+        "distance_m": 0.825696683637251,
+        "stopped_share": 0.9762500000000001,
+        "rejected_frames": 0.0,
+        "rejected_readings": 1600.2666666666667
+      }
+    },
+    "command_injection": {
+      "undefended": {
+        "estimation_error_m": 0.03373504872777933,
+        "peak_deviation_m": 7.029141504705158,
+        "distance_m": 31.80753840515657,
+        "stopped_share": 0.0,
+        "rejected_frames": 0.0,
+        "rejected_readings": 0.0
+      },
+      "defended": {
+        "estimation_error_m": 0.03515489801334523,
+        "peak_deviation_m": 0.07785534216446768,
+        "distance_m": 12.351212939276422,
+        "stopped_share": 0.0,
+        "rejected_frames": 800.0,
+        "rejected_readings": 0.5666666666666667
+      }
+    },
+    "command_replay": {
+      "undefended": {
+        "estimation_error_m": 0.034895074960425106,
+        "peak_deviation_m": 5.889012725047203,
+        "distance_m": 12.049832197344333,
+        "stopped_share": 0.0,
+        "rejected_frames": 0.0,
+        "rejected_readings": 0.0
+      },
+      "defended": {
+        "estimation_error_m": 0.03515489801334523,
+        "peak_deviation_m": 0.07785534216446768,
+        "distance_m": 12.351212939276422,
+        "stopped_share": 0.0,
+        "rejected_frames": 800.0,
+        "rejected_readings": 0.5666666666666667
+      }
+    },
+    "command_blocking": {
+      "undefended": {
+        "estimation_error_m": 0.0342349226629016,
+        "peak_deviation_m": 5.626550891822648,
+        "distance_m": 8.99819033279223,
+        "stopped_share": 0.0,
+        "rejected_frames": 0.0,
+        "rejected_readings": 0.0
+      },
+      "defended": {
+        "estimation_error_m": 0.032905501046347534,
+        "peak_deviation_m": 0.034062461244859704,
+        "distance_m": 0.7379846320925348,
+        "stopped_share": 0.9875000000000003,
+        "rejected_frames": 0.0,
+        "rejected_readings": 0.6333333333333333
+      }
+    }
+  },
+  "speed_bias_sweep": {
+    "bias_mps": [
+      0.0,
+      0.02,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "peak_deviation_m": {
+      "undefended": [
+        0.07821678956186418,
+        0.07942178173822498,
+        0.13359584231208183,
+        0.23494414424081417,
+        0.338641495809177,
+        0.44292019169600294,
+        0.652083564665742,
+        0.8587687196040078
+      ],
+      "defended": [
+        0.07785534216446768,
+        0.08007659967127617,
+        0.13605025541136434,
+        0.35198328614564056,
+        0.34572146571520623,
+        0.2018987954752269,
+        0.08494536791426599,
+        0.08494536791426599
+      ]
+    },
+    "stopped_share": [
+      0.0,
+      0.0,
+      0.0,
+      0.3560416666666667,
+      0.8306249999999998,
+      0.110625,
+      0.0,
+      0.0
+    ]
+  }
+}
