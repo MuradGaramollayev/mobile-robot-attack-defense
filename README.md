@@ -62,7 +62,7 @@ A gate catches large errors. A moderate bias slips through part of the time and 
 | No defence (m) | 0.13 | 0.23 | 0.34 | 0.44 | 0.65 |
 | With defence (m) | 0.14 | 0.35 | 0.35 | 0.20 | 0.08 |
 
-Around 0.10 m/s the gated filter is worse than the plain one. Once the estimate is wrong, the gate starts to reject the correct beacon readings. My first version had no protection against this and the estimate ran away completely. The safe stop after three rejected beacons limits the damage, but does not remove it.
+Around 0.10 m/s the gated filter is worse than the plain one. Once the estimate is wrong, the gate starts to reject the correct beacon readings. Without a further check the estimate ran away completely during development. The safe stop after three rejected beacons limits the damage, but does not remove it.
 
 ## Quick start
 
